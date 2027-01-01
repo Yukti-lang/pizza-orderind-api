@@ -1,5 +1,11 @@
+import os
+from dotenv import load_dotenv
 from pydantic import BaseModel
 from typing import Optional
+
+load_dotenv()
+sec_key = os.getenv("JWT_SECRET_KEY")
+
 
 class Pizza(BaseModel):
     id: int
@@ -48,7 +54,7 @@ class Update_StatusModel(BaseModel):
     status:Optional[str] = "PENDING"
 
 class Settings(BaseModel):
-    authjwt_secret_key: str = '0711a99ff8905ba5e0799d1ac9d987583f80f838bfd59e153f7a7c5dd610c34b'
+    authjwt_secret_key: str = sec_key
 
 class LoginUser(BaseModel):
     username: str
