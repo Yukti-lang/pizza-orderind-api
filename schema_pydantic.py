@@ -33,7 +33,7 @@ class SignUser(BaseModel):
         }
 
 class Order(BaseModel):
-    qty : str
+    qty : int
     flavour : str
     pizza_size : str
 
