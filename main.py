@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from order_routes import order_route
-from auth_routes import auth_route
+from routes.order_routes import order_route
+from routes.auth_routes import auth_route
 from fastapi_jwt_auth import AuthJWT
 from schema_pydantic import Settings
 
